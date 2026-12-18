@@ -1,0 +1,17 @@
+{
+  "generated_at": "2026-12-17",
+  "players": [
+    {
+      "id": 1,
+      "name": "Иван Петров",
+      "nick": "ivan_petrov",
+      "email": "ivan.petrov@mail.ru",
+      "password": "x7Kp2mQ9",
+      "registered_at": "2024-03-15",
+      "last_login": "2026-12-10",
+      "server": "survival",
+      "status": "gold",
+      "city": "Москва"
+    }
+  ]
+}
